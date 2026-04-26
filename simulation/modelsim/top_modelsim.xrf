@@ -1,0 +1,8 @@
+vendor_name = ModelSim
+source_file = 1, C:/altera/13.0sp1/final_project/top.sv
+source_file = 1, C:/altera/13.0sp1/final_project/testbench_instrmem.sv
+source_file = 1, C:/altera/13.0sp1/final_project/db/top.cbx.xml
+source_file = 1, C:/altera/13.0sp1/final_project/program.hex
+source_file = 1, C:/altera/13.0sp1/final_project/top.sdc
+design_name = top
+instance = comp, \clk~I , clk, top, 1

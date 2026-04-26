@@ -1,0 +1,5 @@
+set tool_name "ModelSim-Altera (SystemVerilog)"
+set corner_file_list {
+	{{"Slow Model"} {top.svo top_v.sdo}}
+	{{"Fast Model"} {top_fast.svo top_v_fast.sdo}}
+}

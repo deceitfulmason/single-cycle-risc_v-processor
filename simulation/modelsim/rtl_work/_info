@@ -1,0 +1,49 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1\final_project\simulation\modelsim
+vtestbench
+Z1 DXx6 sv_std 3 std 0 22 F[19LRNL:5;XmIFh[XOPn1
+!i10b 1
+!s100 _@FRSX>RS1CaX?jV?6cEO1
+IcM:?@VNEKBZ7H2WWz90213
+Z2 VhGfW:390DM[oDMzegDH9`2
+Z3 !s105 testbench_processadorcompleto_sv_unit
+S1
+Z4 dC:\altera\13.0sp1\final_project\simulation\modelsim
+w1777178285
+Z5 8../../testbench_processadorcompleto.sv
+Z6 F../../testbench_processadorcompleto.sv
+L0 1
+Z7 OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1777178292.540000
+!s107 ../../testbench_processadorcompleto.sv|
+Z8 !s90 -reportprogress|300|../../testbench_processadorcompleto.sv|
+!s101 -O0
+o-O0
+vtop
+R1
+Z9 !s100 fG?MOFcJJT328R`<^M:5n2
+Z10 I:Uh0e?PCMEX8;gOESlR611
+Z11 VBAam@_^V]c>[BYO`e7i3@3
+Z12 !s105 top_sv_unit
+S1
+R4
+Z13 w1777177878
+Z14 8../../top.sv
+Z15 F../../top.sv
+L0 1
+R7
+r1
+31
+Z16 !s90 -reportprogress|300|../../top.sv|
+o-O0
+Z17 !s108 1777178218.006000
+Z18 !s107 ../../top.sv|
+!i10b 1
+!s85 0
+!s101 -O0

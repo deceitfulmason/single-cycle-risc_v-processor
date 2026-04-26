@@ -1,0 +1,4 @@
+
+riscv processador(.clk(clk));
+
+$readmemh("program.hex", processador.instrArray);

@@ -1,0 +1,69 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do top_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -sv -work work +incdir+C:/altera/13.0sp1/final_project {C:/altera/13.0sp1/final_project/top.sv}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# 
+pwd
+# C:/altera/13.0sp1/final_project/simulation/modelsim
+vlog ../../top.sv
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+vlog ../../top.sv
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+vlog ../../testbench_processadorcompleto.sv
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+vsim testbench
+# vsim testbench 
+# Loading sv_std.std
+# Loading work.testbench
+# Loading work.top
+# ** Warning: (vsim-3008) ../../testbench_processadorcompleto.sv(15): [CNNODP] - Component name (Rst) is not on a downward path.
+# 
+#         Region: /testbench
+# ** Error: (vsim-3043) ../../testbench_processadorcompleto.sv(15): Unresolved reference to 'Rst' in processador.Rst.
+# 
+#         Region: /testbench
+# Error loading design
+vlog ../../testbench_processadorcompleto.sv
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+vsim testbench
+# vsim testbench 
+# Loading sv_std.std
+# Loading work.testbench
+# Loading work.top
+add wave -radix hex sim:/testbench/processador/pc
+add wave -radix hex sim:/testbench/processador/instr
+add wave -radix hex sim:/testbench/processador/regFile
+add wave -radix hex sim:/testbench/processador/aluResult
+add wave sim:/testbench/processador/zero
+add wave sim:/testbench/processador/pcSrc
+run 500ns
